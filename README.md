@@ -28,7 +28,7 @@
 
 ## 🌐 Portfolio
 
-Coming soon...
+rakeshdev.gt.tc
 
 ## 🎯 Goal
 
