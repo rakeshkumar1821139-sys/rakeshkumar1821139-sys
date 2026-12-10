@@ -2,37 +2,34 @@
 
 ### Aspiring Software Developer
 
-🎓 BCA Student  
-💻 Learning C++, JavaScript & Data Structures & Algorithms  
-🚀 Building projects and improving my problem-solving skills
+Undergraduate in Computer Applications interested in Software Development and Web Technologies.
+
+- 💻 Learning JavaScript, C++ and Data Structures & Algorithms
+- 🌐 Building responsive websites and practical projects
+- 📚 Improving programming and problem-solving skills
+- 🚀 Focused on growing as a Software Developer
 
 ## 🛠️ Technologies
 
-- C++
-- JavaScript
 - HTML
 - CSS
+- JavaScript
+- C
+- C++
 
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms
-- C++
-- JavaScript
-- Problem Solving
-
-## 🚀 Projects
-
-- Campus Lost & Found Portal
-- ACT Fee Tracker
-- Amazon Clone
+- C++ Problem Solving
+- jQuery
 
 ## 🌐 Portfolio
 
-rakeshdev.gt.tc
+https://rakeshdev.gt.tc/
 
-## 🎯 Goal
+## 🎯 My Goal
 
-To become a skilled Software Developer and build useful real-world applications.
+To become a skilled Software Developer by continuously learning, building projects and solving real-world problems.
 
 ---
 
