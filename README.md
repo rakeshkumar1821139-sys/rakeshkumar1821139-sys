@@ -25,7 +25,7 @@ Undergraduate in Computer Applications interested in Software Development and We
 
 ## 🌐 Portfolio
 
-https://rakeshdev.gt.tc/
+[Visit My Portfolio](https://rakeshdev.gt.tc/)
 
 ## 🎯 My Goal
 
